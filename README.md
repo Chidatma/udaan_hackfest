@@ -1,4 +1,4 @@
-# MedBuddy — AI That Sits Between a Patient and Confusion
+# MedAssist — AI That Sits Between a Patient and Confusion
 ### IAR Udaan Hackathon 2026 
 
 > Upload your prescription or discharge summary and instantly get a plain-language explanation, medication schedule, side effect alerts, and a follow-up checklist — all simplified directly from your document.
